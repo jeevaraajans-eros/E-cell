@@ -1,7 +1,7 @@
 // Configuration file for easy updates
 export const CONFIG = {
   // Registration URLs - Update these with actual URLs
-  registrationFormUrl: "YOUR_REGISTRATION_FORM_URL_HERE", // Replace with actual registration form URL
+  registrationFormUrl: "https://forms.gle/YztFutivx8AA3bf96", // Registration form URL
   eurekaRegistrationUrl: "https://ecell.in/eureka",
   
   // Event Details

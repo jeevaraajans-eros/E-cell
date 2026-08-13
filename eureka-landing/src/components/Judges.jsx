@@ -89,7 +89,7 @@ const Judges = () => {
             className="text-xl text-gray-600 max-w-3xl mx-auto"
           >
             Experienced startup mentors, founders and entrepreneurship professionals will evaluate the pitches.
-          </p>
+          </motion.p>
         </motion.div>
 
         <motion.div

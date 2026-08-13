@@ -1,7 +1,7 @@
 import { motion } from 'framer-motion';
 import { useInView } from 'framer-motion';
 import { useRef } from 'react';
-import { Calendar, Clock, CheckCircle, AlertCircle } from 'lucide-react';
+import { Clock, AlertCircle } from 'lucide-react';
 import { CONFIG } from '../config';
 
 const Timeline = () => {
@@ -17,22 +17,6 @@ const Timeline = () => {
       highlight: true,
       color: "from-red-500 to-red-600"
     },
-    {
-      date: CONFIG.dates.competitionDate,
-      title: "Pitching Competition",
-      description: "The competition must be conducted by this date.",
-      icon: <Calendar size={24} />,
-      highlight: false,
-      color: "from-primary-500 to-primary-600"
-    },
-    {
-      date: CONFIG.dates.submissionDeadline,
-      title: "Final Submission",
-      description: "Participant list, event report, photos and top-entry details must be submitted.",
-      icon: <CheckCircle size={24} />,
-      highlight: false,
-      color: "from-accent-500 to-accent-600"
-    }
   ];
 
   const containerVariants = {
